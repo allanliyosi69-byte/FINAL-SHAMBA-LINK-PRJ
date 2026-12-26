@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View farm product details and contact the farmer directly through Shamba Kenya Link.">
+    <title>Product details | Shamba Kenya Link</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="detail-page">
+    <header>
+        <a class="logo-section brand-link" href="index.html" aria-label="Shamba Kenya Link home">
+            <img src="images/logo.jpg" alt="" class="logo">
+            <span>
+                <strong>SHAMBA KENYA LINK</strong>
+                <small>Connecting Kenyan farmers to buyers</small>
+            </span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="farmers.html">Farmers</a>
+            <a href="About.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="product-details" aria-live="polite">
+        <div class="details-image">
+            <img id="productImage" src="images/vegetables.jpg" alt="Farm product">
+        </div>
+        <section class="details-info" aria-labelledby="productName">
+            <p class="eyebrow">FARM PRODUCT</p>
+            <h1 id="productName">Loading product…</h1>
+            <dl class="product-facts">
+                <div><dt>Price</dt><dd id="productPrice"></dd></div>
+                <div><dt>County</dt><dd id="productCounty"></dd></div>
+                <div><dt>Seller</dt><dd id="productSeller"></dd></div>
+                <div><dt>Phone</dt><dd id="productPhone"></dd></div>
+                <div><dt>Product type</dt><dd id="productType"></dd></div>
+            </dl>
+            <p id="productDescription" class="product-description"></p>
+            <div class="details-actions">
+                <a id="callSeller" href="#" class="contact-btn">Call seller</a>
+                <a id="whatsappSeller" href="#" class="whatsapp-btn">WhatsApp seller</a>
+                <button id="addToCart" type="button" class="button">Add to cart</button>
+            </div>
+            <a href="products.html" class="button button-secondary">Back to products</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Shamba Kenya Link. Product availability and prices are confirmed by each seller.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

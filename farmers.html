@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="List farm produce and connect directly with buyers across Kenya on Shamba Kenya Link.">
+
+    <title>Farmers - Shamba Kenya Link</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="site-page">
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo-section">
+
+            <img src="images/logo.jpg" alt="Logo" class="logo">
+
+            <div>
+                <h1>SHAMBA KENYA LINK</h1>
+                <p>Connecting Kenyan Farmers to Buyers</p>
+            </div>
+
+        </div>
+
+        <nav aria-label="Main navigation">
+
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="farmers.html" aria-current="page">Farmers</a>
+            <a href="About.html">About</a>
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- FARMER REGISTRATION -->
+
+    <main>
+        <section class="farmers-page">
+
+            <h2>Sell Your Produce</h2>
+
+            <p class="farmer-intro">
+                Register your farm produce and connect directly with buyers across Kenya.
+            </p>
+
+            <div id="farmer-auth-required" class="auth-required">
+                <p>To publish a live listing, sign in with a farmer account.</p>
+                <a class="button" href="login.html">Sign in</a>
+                <a class="button button-secondary" href="register.html">Create account</a>
+            </div>
+
+
+            <div class="farmer-form">
+
+                <form id="farmerForm">
+
+                    <!-- FARMER NAME -->
+
+                    <label for="farmerName">Your name</label>
+                    <input type="text" id="farmerName" name="farmerName" placeholder="e.g. Amina Wanjiku"
+                        autocomplete="name" minlength="2" maxlength="100" required>
+
+
+                    <!-- PHONE -->
+
+                    <label for="farmerPhone">Mobile number</label>
+                    <input type="tel" id="farmerPhone" name="farmerPhone" placeholder="e.g. 0712 345 678"
+                        autocomplete="tel" inputmode="tel" required>
+
+                    <div class="checkbox-field">
+                        <input type="checkbox" id="farmerHasWhatsApp" name="hasWhatsApp">
+                        <label for="farmerHasWhatsApp">This number can receive WhatsApp messages</label>
+                    </div>
+
+                    <div class="checkbox-field checkbox-consent">
+                        <input type="checkbox" id="contactConsent" name="contactConsent" required>
+                        <label for="contactConsent">I have permission to share this number, and I agree it can be shown
+                            to buyers on my listing.</label>
+                    </div>
+
+
+                    <!-- COUNTY -->
+
+                    <label for="farmerCounty">County</label>
+                    <select id="farmerCounty" name="farmerCounty" required>
+
+                        <option value="">Select County</option>
+
+                        <option>Nairobi</option>
+                        <option>Kiambu</option>
+                        <option>Nakuru</option>
+                        <option>Uasin Gishu</option>
+                        <option>Trans Nzoia</option>
+                        <option>Nyeri</option>
+                        <option>Murang'a</option>
+                        <option>Machakos</option>
+                        <option>Kajiado</option>
+                        <option>Meru</option>
+                        <option>Embu</option>
+                        <option>Kirinyaga</option>
+                        <option>Laikipia</option>
+                        <option>Bungoma</option>
+                        <option>Kakamega</option>
+                        <option>Kisumu</option>
+                        <option>Siaya</option>
+                        <option>Homa Bay</option>
+                        <option>Migori</option>
+                        <option>Busia</option>
+                        <option>Kericho</option>
+                        <option>Bomet</option>
+                        <option>Nandi</option>
+                        <option>Elgeyo Marakwet</option>
+                        <option>West Pokot</option>
+                        <option>Turkana</option>
+                        <option>Samburu</option>
+                        <option>Isiolo</option>
+                        <option>Garissa</option>
+                        <option>Wajir</option>
+                        <option>Mandera</option>
+                        <option>Marsabit</option>
+                        <option>Taita Taveta</option>
+                        <option>Kwale</option>
+                        <option>Mombasa</option>
+                        <option>Kilifi</option>
+                        <option>Kitui</option>
+                        <option>Makueni</option>
+                        <option>Tharaka Nithi</option>
+                        <option>Nyandarua</option>
+                        <option>Vihiga</option>
+                        <option>Narok</option>
+                        <option>Baringo</option>
+                        <option>Nyamira</option>
+                        <option>Kisii</option>
+                        <option>Lamu</option>
+
+                    </select>
+
+
+                    <!-- PRODUCT NAME -->
+
+                    <label for="productName">Product name</label>
+                    <input type="text" id="productName" name="productName" placeholder="e.g. Maize" minlength="2"
+                        maxlength="120" required>
+
+
+                    <!-- PRODUCT TYPE -->
+
+                    <label for="productType">Product type</label>
+                    <select id="productType" name="productType" required>
+
+                        <option value="">Select Product Type</option>
+
+                        <option>Animal Products</option>
+                        <option>Cash Crops</option>
+                        <option>Vegetables</option>
+                        <option>Fruits</option>
+                        <option>Cereals</option>
+                        <option>Livestock</option>
+
+                    </select>
+
+
+                    <!-- PRICE -->
+
+                    <label for="productPrice">Price and unit</label>
+                    <input type="text" id="productPrice" name="productPrice" placeholder="e.g. KSh 3,200 per bag"
+                        minlength="2" maxlength="80" required>
+
+                    <label for="productQuantity">Available quantity</label>
+                    <input type="number" id="productQuantity" name="productQuantity" min="0" step="1" value="1" required>
+
+
+                    <!-- DESCRIPTION -->
+
+                    <label for="productDescription">Product description <span>(optional)</span></label>
+                    <textarea id="productDescription" name="productDescription" placeholder="Describe your product..."
+                        rows="5" maxlength="1200"></textarea>
+
+
+                    <!-- IMAGE -->
+
+                    <label for="productImage">Product image <span>(under 900 KB)</span></label>
+                    <input type="file" id="productImage" name="productImage" accept="image/jpeg,image/png,image/webp"
+                        required>
+
+
+                    <!-- SUBMIT -->
+
+                    <button type="submit">
+                        Register Produce
+                    </button>
+
+
+                    <!-- SUCCESS MESSAGE -->
+
+                    <p id="success-message" class="form-message" role="status" hidden></p>
+
+                </form>
+
+            </div>
+
+                <p id="farmer-data-note" class="local-data-note">Listings are saved to your farmer account and become available through the marketplace.</p>
+                <p class="dashboard-link"><a href="dashboard.html">Manage your listings</a></p>
+
+        </section>
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 Shamba Kenya Link. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

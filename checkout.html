@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Shamba Kenya Link</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="site-page">
+    <header>
+        <a class="logo-section brand-link" href="index.html">
+            <img src="images/logo.jpg" alt="" class="logo">
+            <span><strong>SHAMBA KENYA LINK</strong><small>Connecting Kenyan farmers to buyers</small></span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="farmers.html">Farmers</a>
+            <a href="checkout.html" aria-current="page" class="header-cart">Cart <span id="cart-count">0</span></a>
+        </nav>
+    </header>
+    <main class="checkout-shell">
+        <p class="eyebrow">SECURE CHECKOUT</p>
+        <h1>Review your order</h1>
+        <div class="checkout-grid">
+            <form id="checkout-form" class="checkout-card">
+                <h2>Delivery details</h2>
+                <label for="customerName">Full name</label>
+                <input id="customerName" name="customerName" autocomplete="name" required>
+                <label for="customerPhone">Mobile number</label>
+                <input id="customerPhone" name="customerPhone" autocomplete="tel" inputmode="tel" required>
+                <label for="deliveryAddress">Delivery address</label>
+                <input id="deliveryAddress" name="deliveryAddress" autocomplete="street-address" required>
+                <label for="county">County</label>
+                <select id="county" name="county" required>
+                    <option value="">Select county</option>
+                    <option>Nairobi</option><option>Kiambu</option><option>Nakuru</option>
+                    <option>Uasin Gishu</option><option>Meru</option><option>Embu</option>
+                </select>
+                <label for="delivery">Delivery method</label>
+                <select id="delivery" name="delivery" required>
+                    <option value="Standard">Farmer or market pickup</option>
+                    <option value="Express">Arrange delivery with seller</option>
+                </select>
+                <label for="payment">Payment method</label>
+                <select id="payment" name="payment" required>
+                    <option value="M-PESA">M-PESA</option>
+                    <option value="Cash on delivery">Cash on delivery / pickup</option>
+                </select>
+                <p class="local-data-note">Orders are submitted to the live backend. M-Pesa prompts are sent only when Daraja credentials and callbacks are configured.</p>
+                <button type="submit" class="button">Place order</button>
+                <p id="checkout-message" class="form-message" role="status" hidden></p>
+            </form>
+            <aside class="checkout-card">
+                <h2>Order summary</h2>
+                <div id="checkout-items"></div>
+                <p><strong>Total: <span id="checkout-total">KSh 0</span></strong></p>
+            </aside>
+        </div>
+    </main>
+    <footer><p>&copy; 2026 Shamba Kenya Link.</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>

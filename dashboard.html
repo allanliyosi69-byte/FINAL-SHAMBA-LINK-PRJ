@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manage product listings saved in this browser on Shamba Kenya Link.">
+    <title>My listings | Shamba Kenya Link</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="site-page dashboard-page">
+    <header>
+        <a class="logo-section brand-link" href="index.html" aria-label="Shamba Kenya Link home">
+            <img src="images/logo.jpg" alt="" class="logo">
+            <span><strong>SHAMBA KENYA LINK</strong><small>Connecting Kenyan farmers to buyers</small></span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="farmers.html">Farmers</a>
+            <a href="dashboard.html" aria-current="page">My dashboard</a>
+            <a href="About.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="dashboard dashboard-redesign">
+        <section class="dashboard-hero" aria-labelledby="dashboard-title">
+            <div class="dashboard-hero-copy">
+                <p class="dashboard-kicker">GROWING TOGETHER · KENYA</p>
+                <h1 id="dashboard-title">Good things grow when they're seen.</h1>
+                <p>Keep your harvest in the spotlight. Manage your listings and help buyers find fresh produce from your farm.</p>
+                <div class="dashboard-hero-actions">
+                    <a class="button dashboard-primary-action" href="farmers.html">Add a product <span aria-hidden="true">+</span></a>
+                    <a class="dashboard-browse-link" href="products.html">Explore the marketplace <span aria-hidden="true">→</span></a>
+                    <button id="signOutButton" class="button button-secondary" type="button" hidden>Sign out</button>
+                </div>
+            </div>
+            <div class="dashboard-hero-photo">
+                <img src="images/hero.jpeg" alt="A farmer checking a fresh maize harvest">
+                <span class="dashboard-photo-label">Rooted in Kenya. Ready for market.</span>
+            </div>
+        </section>
+
+        <p id="dashboard-data-note" class="local-data-note dashboard-data-note">Listings are stored by your Shamba Kenya Link account and shared through the marketplace.</p>
+
+        <section class="dashboard-overview" aria-labelledby="dashboard-overview-title">
+            <div class="dashboard-overview-heading">
+                <div>
+                    <p class="dashboard-kicker">YOUR FARM AT A GLANCE</p>
+                    <h2 id="dashboard-overview-title">A little progress goes a long way.</h2>
+                </div>
+                <span class="dashboard-overview-mark" aria-hidden="true">✳</span>
+            </div>
+            <div class="dashboard-stat-grid" aria-label="Farmer performance overview">
+                <div class="dashboard-stat"><span>Active listings</span><strong id="dash-active-listings">0</strong></div>
+                <div class="dashboard-stat"><span>Completed orders</span><strong>0</strong></div>
+                <div class="dashboard-stat"><span>Total sales</span><strong>KSh 0</strong></div>
+                <div class="dashboard-stat"><span>Trust score</span><strong id="dash-trust-score">Unrated</strong></div>
+            </div>
+        </section>
+
+        <section class="dashboard-listings-section" aria-labelledby="dashboard-listings-title">
+            <div class="dashboard-section-heading">
+                <div>
+                    <p class="eyebrow">YOUR FARM STAND</p>
+                    <h2 id="dashboard-listings-title">My listings</h2>
+                    <p>Fresh produce you're sharing with buyers.</p>
+                </div>
+                <a class="button dashboard-listings-action" href="farmers.html">List another product <span aria-hidden="true">+</span></a>
+            </div>
+            <div id="dashboard-auth-required" class="auth-required" hidden>
+                <p>Sign in to view and manage your listings.</p>
+                <a class="button" href="login.html">Sign in</a>
+            </div>
+            <p id="dashboard-message" class="form-message" role="status" hidden></p>
+            <p id="dashboard-empty-state" class="empty-state" hidden>You have no saved listings yet. Add a product to get started.</p>
+            <div id="dashboard-listings" class="dashboard-listings"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Shamba Kenya Link. Connecting farmers and buyers across Kenya.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

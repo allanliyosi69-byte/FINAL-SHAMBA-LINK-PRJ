@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse farm products by name and county on Shamba Kenya Link.">
+    <title>Products - Shamba Kenya Link</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="products-page-body">
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo-section">
+            <img src="images/logo.jpg" alt="Shamba Kenya Link Logo" class="logo">
+            <div>
+                <h1>SHAMBA KENYA LINK</h1>
+                <p>Connecting Kenyan Farmers to Buyers</p>
+            </div>
+        </div>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="products.html" aria-current="page">Products</a>
+            <a href="farmers.html">Farmers</a>
+            <a href="About.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+    <!-- PRODUCTS SECTION -->
+    <section class="products-page">
+        <h1>Available farm products</h1>
+        <p id="products-intro" class="products-intro">Browse example listings by product or county. Check availability and final prices with each seller.</p>
+
+        <!-- SEARCH AND FILTER -->
+        <div class="search-filter">
+            <label class="sr-only" for="searchInput">Search products</label>
+            <input type="search" id="searchInput" placeholder="Search products..." autocomplete="off">
+
+            <label class="sr-only" for="countyFilter">Filter by county</label>
+            <select id="countyFilter">
+                <option value="all">All Counties</option>
+                <option value="Uasin Gishu">Uasin Gishu</option>
+                <option value="Nakuru">Nakuru</option>
+                <option value="Murang'a">Murang'a</option>
+                <option value="Nyandarua">Nyandarua</option>
+                <option value="Meru">Meru</option>
+                <option value="Nyeri">Nyeri</option>
+                <option value="Embu">Embu</option>
+                <option value="Nandi">Nandi</option>
+                <option value="Kiambu">Kiambu</option>
+                <option value="Kajiado">Kajiado</option>
+                <option value="Machakos">Machakos</option>
+                <option value="Kakamega">Kakamega</option>
+                <option value="Kisumu">Kisumu</option>
+                <option value="Bungoma">Bungoma</option>
+                <option value="Vihiga">Vihiga</option>
+                <option value="Narok">Narok</option>
+                <option value="Nyanza">Nyanza</option>
+            </select>
+            <label class="sr-only" for="categoryFilter">Filter by category</label>
+            <select id="categoryFilter">
+                <option value="all">All categories</option>
+                <option value="Vegetables">Vegetables</option>
+                <option value="Fruits">Fruits</option>
+                <option value="Cereals">Cereals</option>
+                <option value="Livestock">Livestock</option>
+                <option value="Animal Products">Animal products</option>
+            </select>
+            <label class="sr-only" for="priceFilter">Filter by price</label>
+            <select id="priceFilter">
+                <option value="all">Any price</option>
+                <option value="under1000">Under KSh 1,000</option>
+                <option value="1000to5000">KSh 1,000–5,000</option>
+                <option value="above5000">Above KSh 5,000</option>
+            </select>
+            <label class="sr-only" for="availabilityFilter">Filter by availability</label>
+            <select id="availabilityFilter">
+                <option value="all">Any availability</option>
+                <option value="available">Available now</option>
+            </select>
+        </div>
+
+        <!-- ALL PRODUCTS -->
+        <div class="product-container" id="product-container">
+
+            <!-- MAIZE -->
+            <div class="product-card" data-county="Uasin Gishu">
+                <img src="images/maize 2.jpeg" alt="Maize">
+                <h3>Maize</h3>
+                <p>Price: KSh 3,200 per bag</p>
+                <p>County: Uasin Gishu</p>
+                <p>Seller: John Kiptoo</p>
+                <a href="product-details.html?product=maize" class="details-btn">
+                    View Details
+                </a>
+            </div>
+
+            <!-- TOMATOES -->
+            <div class="product-card" data-county="Nakuru">
+                <img src="images/tomatoes.jpeg" alt="Tomatoes">
+                <h3>Tomatoes</h3>
+                <p>Price: KSh 120 per kg</p>
+                <p>County: Nakuru</p>
+                <p>Seller: Mary Wanjiru</p>
+                <a href="product-details.html?product=tomatoes" class="details-btn">
+                    View Details
+                </a>
+            </div>
+
+            <!-- AVOCADO -->
+            <div class="product-card" data-county="Murang'a">
+                <img src="images/avocado.jpeg" alt="Avocado">
+                <h3>Avocado</h3>
+                <p>Price: KSh 15 per piece</p>
+                <p>County: Murang'a</p>
+                <p>Seller: Peter Mwangi</p>
+                <a href="product-details.html?product=avocado" class="details-btn">
+                    View Details
+                </a>
+            </div>
+
+            <!-- MILK -->
+            <div class="product-card" data-county="Nyandarua">
+                <img src="images/milk.jpeg" alt="Fresh Milk">
+                <h3>Fresh Milk</h3>
+                <p>Price: KSh 65 per litre</p>
+                <p>County: Nyandarua</p>
+                <p>Seller: Jane Njeri</p>
+                <a href="product-details.html?product=milk" class="details-btn">
+                    View Details
+                </a>
+            </div>
+
+            <!-- POTATOES -->
+            <div class="product-card" data-county="Meru">
+                <img src="images/potatoes.jpeg" alt="Potatoes">
+                <h3>Potatoes</h3>
+                <p>Price: KSh 2,500 per bag</p>
+                <p>County: Meru</p>
+                <p>Seller: David Mutuma</p>
+                <a href="product-details.html?product=potatoes" class="details-btn">
+                    View Details
+                </a>
+            </div>
+
+            <!-- CARROTS -->
+            <div class="product-card" data-county="Nyeri">
+                <img src="images/carrots.jpeg" alt="Carrots">
+                <h3>Carrots</h3>
+                <p>Price: KSh 100 per kg</p>
+                <p>County: Nyeri</p>
+                <p>Seller: Lucy Wambui</p>
+                <a href="product-details.html?product=carrots" class="details-btn">
+                    View Details
+                </a>
+            </div>
+
+            <!-- BEANS -->
+            <div class="product-card" data-county="Embu">
+                <img src="images/beans.jpeg" alt="Beans">
+                <h3>Beans</h3>
+                <p>Price: KSh 180 per kg</p>
+                <p>County: Embu</p>
+                <p>Seller: Samuel Kariuki</p>
+                <a href="product-details.html?product=beans" class="details-btn">
+                    View Details
+                </a>
+            </div>
+
+            <!-- PINEAPPLES -->
+            <div class="product-card" data-county="Nandi">
+                <img src="images/painaples.jpg" alt="Pineapples">
+                <h3>Pineapples</h3>
+                <p>Price: KSh 2,400 per crate</p>
+                <p>County: Nandi</p>
+                <p>Seller: Peter Onderi</p>
+                <a href="product-details.html?product=pineapples" class="details-btn">
+                    View Details
+                </a>
+            </div>
+
+            <!-- PIGS -->
+            <div class="product-card" data-county="Uasin Gishu">
+                <img src="images/pigs.jpg" alt="Pigs">
+                <h3>Pigs</h3>
+                <p>Price: KSh 18,000 per pig (90kg)</p>
+                <p>County: Uasin Gishu</p>
+                <p>Seller: Samuel Kariuki</p>
+                <a href="product-details.html?product=pigs" class="details-btn">
+                    View Details
+                </a>
+            </div>
+
+            <!-- SUKUMA WIKI -->
+            <div class="product-card" data-county="Kiambu">
+                <img src="images/skumawiki.jpg" alt="Sukuma Wiki">
+                <h3>Sukuma Wiki</h3>
+                <p>Price: KSh 1,500 per crate</p>
+                <p>County: Kiambu</p>
+                <p>Seller: Andrew Kariuki</p>
+                <a href="product-details.html?product=sukuma" class="details-btn">
+                    View Details
+                </a>
+            </div>
+
+            <!-- CHICKS -->
+            <div class="product-card" data-county="Nandi">
+                <img src="images/chicks.jpg" alt="Chicks">
+                <h3>Chicks</h3>
+                <p>Price: KSh 110 per chick</p>
+                <p>County: Nandi</p>
+                <p>Seller: Samuel Korir</p>
+                <a href="product-details.html?product=chicks" class="details-btn">
+                    View Details
+                </a>
+            </div>
+
+            <!-- BANANAS -->
+            <div class="product-card" data-county="Embu">
+                <img src="images/bananas.jpg" alt="Bananas">
+                <h3>Bananas</h3>
+                <p>Price: KSh 66,000 per pickup</p>
+                <p>County: Embu</p>
+                <p>Seller: Karanja Wainaina</p>
+                <a href="product-details.html?product=bananas" class="details-btn">
+                    View Details
+                </a>
+            </div>
+
+            <!-- CABBAGES -->
+            <div class="product-card" data-county="Nakuru">
+                <img src="images/cabbages.jpg" alt="Cabbages">
+                <h3>Cabbages</h3>
+                <p>Price: KSh 10,000 per bag</p>
+                <p>County: Nakuru</p>
+                <p>Seller: Antony Kimau</p>
+                <a href="product-details.html?product=cabbages" class="details-btn">
+                    View Details
+                </a>
+            </div>
+
+            <!-- SWEET POTATOES -->
+            <div class="product-card" data-county="Kisii">
+                <img src="images/sweet potatoes.jpg" alt="Sweet potatoes">
+                <h3>Sweet Potatoes</h3>
+                <p>Price: KSh 5,000 per bag</p>
+                <p>County: Kisii</p>
+                <p>Seller: Antony Too</p>
+                <a href="product-details.html?product=sweet-potatoes" class="details-btn">
+                    View Details
+                </a>
+            </div>
+
+        </div>
+    </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Shamba Kenya Link. Product availability and prices are confirmed by each seller.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
